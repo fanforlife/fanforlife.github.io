@@ -144,7 +144,7 @@
     "team": "NYG",
     "position": "LB",
     "college": "Texas A&M",
-    "jersey_number": "40",
+    "jersey_number": "38",
     "roster_role": "2nd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
@@ -276,7 +276,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -285,7 +285,7 @@
     "position": "K",
     "college": "Texas",
     "jersey_number": "25",
-    "roster_role": "Starter",
+    "roster_role": "Active Roster",
     "next_game": null,
     "kickoff_iso": null,
     "network": null,
@@ -836,7 +836,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -948,7 +948,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -1041,7 +1041,7 @@
     "position": "OL",
     "college": "Florida State",
     "jersey_number": "68",
-    "roster_role": "3rd String",
+    "roster_role": "2nd String",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
     "network": "ESPN",
@@ -1130,7 +1130,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -1200,7 +1200,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -1298,7 +1298,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -1550,7 +1550,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ ARI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -1900,7 +1900,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -2283,15 +2283,15 @@
   },
   {
     "full_name": "Nick Mullens",
-    "team": "JAX",
+    "team": "SEA",
     "position": "QB",
     "college": "Southern Mississippi",
-    "jersey_number": "14",
-    "roster_role": "Practice Squad",
-    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
-    "kickoff_iso": "2026-12-06T13:00:00-05:00",
-    "network": "Fox",
-    "opponent": "@ CHI",
+    "jersey_number": "17",
+    "roster_role": "3rd String",
+    "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
+    "kickoff_iso": "2026-12-07T20:15:00-05:00",
+    "network": "ESPN",
+    "opponent": "vs DAL",
     "injury_status": "",
     "sport": "NFL"
   },
@@ -2754,7 +2754,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -2852,7 +2852,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs CIN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -2908,7 +2908,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -3504,7 +3504,7 @@
     "team": "DAL",
     "position": "WR",
     "college": "University of South Florida",
-    "jersey_number": "13",
+    "jersey_number": "85",
     "roster_role": "Practice Squad",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
@@ -3518,7 +3518,7 @@
     "team": "DAL",
     "position": "WR",
     "college": "N.C. State",
-    "jersey_number": "13",
+    "jersey_number": "85",
     "roster_role": "Practice Squad",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
@@ -3547,7 +3547,7 @@
     "position": "DB",
     "college": "Texas",
     "jersey_number": "25",
-    "roster_role": "2nd String",
+    "roster_role": "Injured Reserve",
     "next_game": "Sun, Dec 6 @ 7:20pm Central / 5:20pm Pacific",
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
@@ -3692,7 +3692,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ ARI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -4028,7 +4028,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -4051,7 +4051,7 @@
     "position": "DB",
     "college": "Utah State",
     "jersey_number": "35",
-    "roster_role": "Injured Reserve",
+    "roster_role": "2nd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
@@ -4140,7 +4140,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -4518,7 +4518,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -4541,7 +4541,7 @@
     "position": "DB",
     "college": "Boston College",
     "jersey_number": "16",
-    "roster_role": "TRD",
+    "roster_role": "Practice Squad",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
@@ -4672,7 +4672,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -4821,7 +4821,7 @@
     "position": "WR",
     "college": "Alabama",
     "jersey_number": "0",
-    "roster_role": "Reserve",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
@@ -5302,7 +5302,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ ARI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -5437,12 +5437,12 @@
     "position": "OL",
     "college": "California",
     "jersey_number": "65",
-    "roster_role": "Injured Reserve",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -5484,7 +5484,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -6072,7 +6072,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -6996,7 +6996,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ MIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -7094,7 +7094,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -7220,7 +7220,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -7242,7 +7242,7 @@
     "team": "SEA",
     "position": "LS",
     "college": "Northern Colorado",
-    "jersey_number": "48",
+    "jersey_number": "46",
     "roster_role": "Practice Squad",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
@@ -7836,7 +7836,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -8004,7 +8004,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -8172,7 +8172,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -8186,7 +8186,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "vs HOU",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -8802,7 +8802,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -8956,7 +8956,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9012,7 +9012,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9096,7 +9096,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -9161,7 +9161,7 @@
     "position": "WR",
     "college": "TCU",
     "jersey_number": "88",
-    "roster_role": "Practice Squad",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 3:05pm Central / 1:05pm Pacific",
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
@@ -9362,7 +9362,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ CLE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9376,7 +9376,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs LAC",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -9474,7 +9474,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9572,7 +9572,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ CLE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9586,7 +9586,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ CLE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -9702,6 +9702,20 @@
     "sport": "NFL"
   },
   {
+    "full_name": "Jason Pinnock",
+    "team": "GB",
+    "position": "DB",
+    "college": "Pittsburgh",
+    "jersey_number": "25",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
+    "kickoff_iso": "2026-12-06T13:00:00-05:00",
+    "network": "Fox",
+    "opponent": "@ NO",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Brandin Echols",
     "team": "PIT",
     "position": "DB",
@@ -9712,7 +9726,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "vs HOU",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -9992,7 +10006,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -10132,7 +10146,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -10398,7 +10412,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -10678,7 +10692,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -10706,7 +10720,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ MIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -10902,7 +10916,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -11098,7 +11112,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "vs HOU",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -11252,7 +11266,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ ARI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -11434,7 +11448,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -11714,7 +11728,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -11751,12 +11765,12 @@
     "position": "OL",
     "college": "Stanford",
     "jersey_number": "72",
-    "roster_role": "Reserve",
+    "roster_role": "Injured Reserve",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -11784,7 +11798,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -11812,7 +11826,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -11966,7 +11980,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Doubtful",
     "sport": "NFL"
   },
   {
@@ -12498,7 +12512,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -12736,7 +12750,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -12890,7 +12904,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ MIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -12904,7 +12918,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -13268,7 +13282,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -13758,7 +13772,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ NE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -13772,7 +13786,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -14388,7 +14402,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -14700,6 +14714,20 @@
     "sport": "NFL"
   },
   {
+    "full_name": "Juanyeh Thomas",
+    "team": "DAL",
+    "position": "DB",
+    "college": "Georgia Tech",
+    "jersey_number": "43",
+    "roster_role": "Practice Squad",
+    "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
+    "kickoff_iso": "2026-12-07T20:15:00-05:00",
+    "network": "ESPN",
+    "opponent": "@ SEA",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Timmy Horne",
     "team": "TEN",
     "position": "DL",
@@ -14733,7 +14761,7 @@
     "position": "RB",
     "college": "Sacred Heart University",
     "jersey_number": "36",
-    "roster_role": "2nd String",
+    "roster_role": "Starter",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
@@ -14906,7 +14934,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -14920,6 +14948,34 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
+    "full_name": "Ja'Marcus Ingram",
+    "team": "HOU",
+    "position": "DB",
+    "college": "Buffalo",
+    "jersey_number": "20",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 7:20pm Central / 5:20pm Pacific",
+    "kickoff_iso": "2026-12-06T20:20:00-05:00",
+    "network": "NBC",
+    "opponent": "@ PIT",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
+    "full_name": "Ja'Marcus Ingram",
+    "team": "HOU",
+    "position": "DB",
+    "college": "Texas Tech",
+    "jersey_number": "20",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 7:20pm Central / 5:20pm Pacific",
+    "kickoff_iso": "2026-12-06T20:20:00-05:00",
+    "network": "NBC",
+    "opponent": "@ PIT",
     "injury_status": "",
     "sport": "NFL"
   },
@@ -15060,7 +15116,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -15396,7 +15452,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -15410,7 +15466,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -16040,7 +16096,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs JAX",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -16166,7 +16222,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -16194,7 +16250,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -17272,7 +17328,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -17342,7 +17398,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -17356,7 +17412,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -17580,7 +17636,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -17594,7 +17650,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -17636,7 +17692,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ ARI",
-    "injury_status": "",
+    "injury_status": "Doubtful",
     "sport": "NFL"
   },
   {
@@ -17860,7 +17916,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -17874,7 +17930,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -18322,7 +18378,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -18336,7 +18392,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -18350,6 +18406,34 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs CIN",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
+    "full_name": "Bryce Baringer",
+    "team": "NYG",
+    "position": "P",
+    "college": "Michigan State",
+    "jersey_number": "17",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
+    "kickoff_iso": "2026-12-06T13:00:00-05:00",
+    "network": "Fox",
+    "opponent": "vs SF",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
+    "full_name": "Bryce Baringer",
+    "team": "NYG",
+    "position": "P",
+    "college": "Illinois",
+    "jersey_number": "17",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
+    "kickoff_iso": "2026-12-06T13:00:00-05:00",
+    "network": "Fox",
+    "opponent": "vs SF",
     "injury_status": "",
     "sport": "NFL"
   },
@@ -18588,7 +18672,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -18784,34 +18868,6 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
-    "sport": "NFL"
-  },
-  {
-    "full_name": "Adrian Martinez",
-    "team": "SEA",
-    "position": "QB",
-    "college": "Kansas State",
-    "jersey_number": "9",
-    "roster_role": "Practice Squad",
-    "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
-    "kickoff_iso": "2026-12-07T20:15:00-05:00",
-    "network": "ESPN",
-    "opponent": "vs DAL",
-    "injury_status": "",
-    "sport": "NFL"
-  },
-  {
-    "full_name": "Adrian Martinez",
-    "team": "SEA",
-    "position": "QB",
-    "college": "Nebraska",
-    "jersey_number": "9",
-    "roster_role": "Practice Squad",
-    "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
-    "kickoff_iso": "2026-12-07T20:15:00-05:00",
-    "network": "ESPN",
-    "opponent": "vs DAL",
     "injury_status": "",
     "sport": "NFL"
   },
@@ -19148,7 +19204,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -19325,7 +19381,7 @@
     "position": "LS",
     "college": "Penn State",
     "jersey_number": "41",
-    "roster_role": "2nd String",
+    "roster_role": "Injured Reserve",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
     "network": "ESPN",
@@ -19372,7 +19428,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -19624,7 +19680,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -19890,7 +19946,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs JAX",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -19946,7 +20002,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -20086,7 +20142,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20100,7 +20156,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20114,7 +20170,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20240,7 +20296,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20254,7 +20310,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20300,6 +20356,34 @@
     "sport": "NFL"
   },
   {
+    "full_name": "Jake Haener",
+    "team": "NYG",
+    "position": "QB",
+    "college": "Fresno State",
+    "jersey_number": "13",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
+    "kickoff_iso": "2026-12-06T13:00:00-05:00",
+    "network": "Fox",
+    "opponent": "vs SF",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
+    "full_name": "Jake Haener",
+    "team": "NYG",
+    "position": "QB",
+    "college": "Washington",
+    "jersey_number": "13",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
+    "kickoff_iso": "2026-12-06T13:00:00-05:00",
+    "network": "Fox",
+    "opponent": "vs SF",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Deonte Banks",
     "team": "NYG",
     "position": "DB",
@@ -20310,7 +20394,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20632,7 +20716,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -20674,7 +20758,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs LAC",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -20688,7 +20772,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs LAC",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -20702,7 +20786,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs LAC",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -21094,7 +21178,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -21178,7 +21262,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -21378,6 +21462,20 @@
     "sport": "NFL"
   },
   {
+    "full_name": "BJ Ojulari",
+    "team": "MIA",
+    "position": "LB",
+    "college": "LSU",
+    "jersey_number": "56",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 3:05pm Central / 1:05pm Pacific",
+    "kickoff_iso": "2026-12-06T16:05:00-05:00",
+    "network": "Fox",
+    "opponent": "@ DEN",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Julius Brents",
     "team": "MIA",
     "position": "DB",
@@ -21388,7 +21486,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -22144,7 +22242,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -22368,7 +22466,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -22382,7 +22480,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NYG",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -22405,12 +22503,12 @@
     "position": "DB",
     "college": "Florida State",
     "jersey_number": "4",
-    "roster_role": "2nd String",
+    "roster_role": "Injured Reserve",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -22419,12 +22517,12 @@
     "position": "DB",
     "college": "Mississippi State",
     "jersey_number": "4",
-    "roster_role": "2nd String",
+    "roster_role": "Injured Reserve",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -22452,7 +22550,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -22466,7 +22564,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -22662,7 +22760,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -22928,7 +23026,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Doubtful",
     "sport": "NFL"
   },
   {
@@ -22942,7 +23040,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Doubtful",
     "sport": "NFL"
   },
   {
@@ -23054,7 +23152,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -23328,7 +23426,7 @@
     "team": "DAL",
     "position": "OL",
     "college": "Texas-El Paso",
-    "jersey_number": "67",
+    "jersey_number": "75",
     "roster_role": "2nd String",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
@@ -23954,6 +24052,20 @@
     "sport": "NFL"
   },
   {
+    "full_name": "Mark Perry",
+    "team": "SEA",
+    "position": "DB",
+    "college": "TCU",
+    "jersey_number": "34",
+    "roster_role": "Practice Squad",
+    "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
+    "kickoff_iso": "2026-12-07T20:15:00-05:00",
+    "network": "ESPN",
+    "opponent": "vs DAL",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Hayden Rucci",
     "team": "PHI",
     "position": "TE",
@@ -24127,7 +24239,7 @@
     "position": "QB",
     "college": "South Alabama",
     "jersey_number": "10",
-    "roster_role": "Injured Reserve",
+    "roster_role": "Practice Squad",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
@@ -24141,7 +24253,7 @@
     "position": "QB",
     "college": "Toledo",
     "jersey_number": "10",
-    "roster_role": "Injured Reserve",
+    "roster_role": "Practice Squad",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
@@ -25448,7 +25560,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -25462,7 +25574,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -25476,7 +25588,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -25784,7 +25896,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -26540,7 +26652,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "@ PIT",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -26568,7 +26680,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -26624,7 +26736,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs LAC",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -26708,7 +26820,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -26764,7 +26876,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -27408,7 +27520,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -27422,7 +27534,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -27478,7 +27590,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs CIN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -27800,34 +27912,6 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "@ DEN",
-    "injury_status": "",
-    "sport": "NFL"
-  },
-  {
-    "full_name": "Myles Hinton",
-    "team": "CIN",
-    "position": "OL",
-    "college": "Michigan",
-    "jersey_number": "77",
-    "roster_role": "Active Roster",
-    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
-    "kickoff_iso": "2026-12-06T13:00:00-05:00",
-    "network": "CBS",
-    "opponent": "@ CLE",
-    "injury_status": "",
-    "sport": "NFL"
-  },
-  {
-    "full_name": "Myles Hinton",
-    "team": "CIN",
-    "position": "OL",
-    "college": "Stanford",
-    "jersey_number": "77",
-    "roster_role": "Active Roster",
-    "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
-    "kickoff_iso": "2026-12-06T13:00:00-05:00",
-    "network": "CBS",
-    "opponent": "@ CLE",
     "injury_status": "",
     "sport": "NFL"
   },
@@ -28934,7 +29018,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs JAX",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -29279,12 +29363,12 @@
     "position": "DB",
     "college": "Tulane",
     "jersey_number": "27",
-    "roster_role": "Injured Reserve",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -29293,12 +29377,12 @@
     "position": "DB",
     "college": "Troy",
     "jersey_number": "27",
-    "roster_role": "Injured Reserve",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -29312,7 +29396,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -29326,7 +29410,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -29466,7 +29550,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -29536,7 +29620,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "vs HOU",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -29648,7 +29732,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -29662,7 +29746,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -29713,7 +29797,7 @@
     "position": "WR",
     "college": "Stanford",
     "jersey_number": "5",
-    "roster_role": "3rd String",
+    "roster_role": "2nd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
@@ -30110,7 +30194,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -30992,7 +31076,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs MIA",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -31006,7 +31090,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs MIA",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -31090,7 +31174,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -31790,7 +31874,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -31804,7 +31888,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -33226,7 +33310,7 @@
     "team": "NYG",
     "position": "WR",
     "college": "Tulane",
-    "jersey_number": "38",
+    "jersey_number": "39",
     "roster_role": "Practice Squad",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
@@ -33330,7 +33414,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -33344,7 +33428,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs CAR",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -33423,7 +33507,7 @@
     "position": "WR",
     "college": "Miami",
     "jersey_number": "87",
-    "roster_role": "3rd String",
+    "roster_role": "Starter",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
@@ -34062,6 +34146,20 @@
     "sport": "NFL"
   },
   {
+    "full_name": "Jaydon Blue",
+    "team": "PHI",
+    "position": "RB",
+    "college": "Texas",
+    "jersey_number": "30",
+    "roster_role": "Practice Squad",
+    "next_game": "Sun, Dec 6 @ 3:05pm Central / 1:05pm Pacific",
+    "kickoff_iso": "2026-12-06T16:05:00-05:00",
+    "network": "Fox",
+    "opponent": "@ ARI",
+    "injury_status": "",
+    "sport": "NFL"
+  },
+  {
     "full_name": "Drew Kendall",
     "team": "PHI",
     "position": "OL",
@@ -34576,7 +34674,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -34842,7 +34940,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs CIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -34870,7 +34968,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -34884,7 +34982,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ NO",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35038,7 +35136,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35248,7 +35346,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "vs BUF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35299,12 +35397,12 @@
     "position": "WR",
     "college": "Florida",
     "jersey_number": "17",
-    "roster_role": "Starter",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35313,12 +35411,12 @@
     "position": "WR",
     "college": "Wisconsin",
     "jersey_number": "17",
-    "roster_role": "Starter",
+    "roster_role": "3rd String",
     "next_game": "Sun, Dec 6 @ 12:00pm Central / 10:00am Pacific",
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35444,7 +35542,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35458,7 +35556,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35514,7 +35612,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35528,7 +35626,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "@ CHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35612,7 +35710,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ NE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35668,7 +35766,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35682,7 +35780,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35696,7 +35794,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35738,7 +35836,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs MIA",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35752,7 +35850,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs MIA",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35878,7 +35976,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ CLE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35892,7 +35990,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ CLE",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -35962,7 +36060,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35976,7 +36074,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -35990,7 +36088,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs GB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -36774,7 +36872,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -36788,7 +36886,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -36797,7 +36895,7 @@
     "position": "OL",
     "college": "Iowa",
     "jersey_number": "70",
-    "roster_role": "3rd String",
+    "roster_role": "2nd String",
     "next_game": "Mon, Dec 7 @ 7:15pm Central / 5:15pm Pacific",
     "kickoff_iso": "2026-12-07T20:15:00-05:00",
     "network": "ESPN",
@@ -38043,7 +38141,7 @@
     "position": "OL",
     "college": "Louisville",
     "jersey_number": "50",
-    "roster_role": "3rd String",
+    "roster_role": "Active Roster",
     "next_game": null,
     "kickoff_iso": null,
     "network": null,
@@ -38057,7 +38155,7 @@
     "position": "OL",
     "college": "Northern Illinois",
     "jersey_number": "50",
-    "roster_role": "3rd String",
+    "roster_role": "Active Roster",
     "next_game": null,
     "kickoff_iso": null,
     "network": null,
@@ -38664,7 +38762,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -38790,7 +38888,7 @@
     "kickoff_iso": "2026-12-06T16:25:00-05:00",
     "network": "CBS",
     "opponent": "@ MIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -38860,7 +38958,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs CIN",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -38916,7 +39014,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TEN",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -39014,7 +39112,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -39028,7 +39126,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs DET",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -39378,7 +39476,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -39392,7 +39490,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -39406,7 +39504,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -40386,7 +40484,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -40400,7 +40498,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -41534,7 +41632,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs JAX",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -44376,7 +44474,7 @@
     "kickoff_iso": "2026-12-06T20:20:00-05:00",
     "network": "NBC",
     "opponent": "vs HOU",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -45076,7 +45174,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "vs WAS",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -45118,7 +45216,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ ATL",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -46140,7 +46238,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "Fox",
     "opponent": "vs SF",
-    "injury_status": "",
+    "injury_status": "Questionable",
     "sport": "NFL"
   },
   {
@@ -46826,7 +46924,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -46840,7 +46938,7 @@
     "kickoff_iso": "2026-12-06T13:00:00-05:00",
     "network": "CBS",
     "opponent": "@ TB",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -47106,7 +47204,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
@@ -47120,7 +47218,7 @@
     "kickoff_iso": "2026-12-06T16:05:00-05:00",
     "network": "Fox",
     "opponent": "vs PHI",
-    "injury_status": "",
+    "injury_status": "Out",
     "sport": "NFL"
   },
   {
